@@ -1,0 +1,9 @@
+{
+  "pid": 27694,
+  "started_at": "2026-03-05T05:59:12.830Z",
+  "cwd": "/Users/idayeon/demo-project/omx-practice-springboot",
+  "notify_script": "/opt/homebrew/lib/node_modules/oh-my-codex/scripts/notify-hook.js",
+  "poll_ms": 700,
+  "tracked_files": 0,
+  "seen_turns": 0
+}
